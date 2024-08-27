@@ -16,6 +16,6 @@ I am an individual who is goal-oriented. My capabilities include creating and re
 responsibilities and achievements.  
 
 ## Skills  
-Skill 1  
-Skill 2  
-Skill 3  
+Skill 1 UX/UI 
+Skill 2 HTML 
+Skill 3 CSS 
